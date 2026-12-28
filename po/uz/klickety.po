@@ -139,7 +139,7 @@ msgstr "Klickety"
 #: main.cpp:46
 #, kde-format
 msgid "Klickety is an adaptation of the \"clickomania\" game"
-msgstr "Klickety — \"clickomania\" öyinining moslaştırilgan turi"
+msgstr "Klickety — \"clickomania\" öyinining moslaştirilgan turi"
 
 #: main.cpp:48
 #, kde-format
