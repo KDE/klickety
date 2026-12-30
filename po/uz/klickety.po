@@ -99,13 +99,13 @@ msgstr "Öyin tugadi"
 #: klickety.kcfg:36
 #, kde-format
 msgid "The background color to be used."
-msgstr "İşlatiladigan fon rangi."
+msgstr "Işlatiladigan fon rangi."
 
 #. i18n: ectx: label, entry (BgImage), group (Background)
 #: klickety.kcfg:40
 #, kde-format
 msgid "The background image to be used."
-msgstr "İşlatiladigan fon rasmi."
+msgstr "Işlatiladigan fon rasmi."
 
 #. i18n: ectx: label, entry (CustomWidth), group (CustomGame)
 #: klickety.kcfg:45
